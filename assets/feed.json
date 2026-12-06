@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "announcements": [
+    {
+      "id": "welcome",
+      "type": "new",
+      "title": {
+        "el": "Καλώς ήρθατε στο Patronis Image Optimizer – δωρεάν",
+        "en": "Welcome to Patronis Image Optimizer – free"
+      },
+      "text": {
+        "el": "Μετατρέψτε τις εικόνες σας σε WebP ή AVIF και κάντε το site σας ταχύτερο. Δείτε παρακάτω και τα υπόλοιπα WPat plugins της Patronis Web Services.",
+        "en": "Convert your images to WebP or AVIF and make your site faster. See the other WPat plugins by Patronis Web Services below."
+      },
+      "button": {
+        "el": "Όλα τα plugins",
+        "en": "All plugins"
+      },
+      "url": "https://patronis.gr/plugins/",
+      "start": "",
+      "end": "",
+      "min_version": "",
+      "below_version": ""
+    }
+  ],
+  "plugins": []
+}

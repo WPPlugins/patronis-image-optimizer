@@ -1,0 +1,222 @@
+.patronis-io-wrap { max-width: 1100px; }
+.patronis-io-header { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 14px 18px; margin: 14px 0 14px; }
+.patronis-io-logo { width: 44px; height: 44px; flex: 0 0 44px; object-fit: contain; }
+.patronis-io-header-text { min-width: 0; }
+.patronis-io-wrap .patronis-io-title { display: flex; align-items: baseline; gap: 8px; margin: 0; padding: 0; font-size: 22px; line-height: 1.3; }
+.patronis-io-ver { font-size: 12px; color: #787c82; font-weight: 400; }
+.patronis-io-sub { color: #50575e; margin: 2px 0 0; }
+.patronis-io-wrap .wp-header-end { margin: 0; visibility: hidden; height: 0; border: 0; }
+.patronis-io-panel { background: #fff; border: 1px solid #dcdcde; border-top: 0; padding: 20px 24px; }
+
+.patronis-io-cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 16px; }
+.patronis-io-card { border: 1px solid #dcdcde; border-radius: 6px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; background: #f6f7f7; }
+.patronis-io-card span:last-child { color: #50575e; font-size: 12px; }
+.patronis-io-num { font-size: 24px; font-weight: 600; color: #1d2327; line-height: 1.2; }
+.patronis-io-card.ok .patronis-io-num { color: #008a20; }
+.patronis-io-card.err .patronis-io-num { color: #b32d2e; }
+.patronis-io-card.warn .patronis-io-num { color: #996800; }
+.patronis-io-cards-3 { grid-template-columns: repeat(3, 1fr); max-width: 640px; }
+.patronis-io-panel-top { border-top: 1px solid #dcdcde; }
+
+.patronis-io-summary { font-size: 13px; }
+.patronis-io-alert, .patronis-io-info { padding: 10px 14px; border-left: 4px solid; margin: 12px 0; }
+.patronis-io-alert { border-color: #d63638; background: #fcf0f1; }
+.patronis-io-info { border-color: #72aee6; background: #f0f6fc; }
+
+.patronis-io-bg { border: 1px solid #dcdcde; border-radius: 6px; padding: 16px 18px; margin: 16px 0 8px; background: #fbfbfc; }
+.patronis-io-bg-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.patronis-io-bg-count { font-size: 15px; }
+.patronis-io-bg-count strong { font-size: 18px; }
+.patronis-io-bg-pct { margin-left: auto; font-size: 20px; font-weight: 600; color: #1d2327; font-variant-numeric: tabular-nums; }
+.patronis-io-bg-meta { color: #50575e; font-size: 12px; margin-top: 6px; min-height: 16px; }
+.patronis-io-progress { height: 18px; background: #f0f0f1; border-radius: 9px; overflow: hidden; margin: 10px 0 4px; box-shadow: inset 0 1px 2px rgba(0,0,0,.08); }
+.patronis-io-bar { height: 100%; background: linear-gradient(90deg, #2271b1, #00a32a); transition: width .6s ease; border-radius: 9px; }
+.patronis-io-bar.is-running { background-image: linear-gradient(45deg, rgba(255,255,255,.18) 25%, transparent 25%, transparent 50%, rgba(255,255,255,.18) 50%, rgba(255,255,255,.18) 75%, transparent 75%), linear-gradient(90deg, #2271b1, #00a32a); background-size: 24px 24px, 100% 100%; animation: patronis-io-stripes 1s linear infinite; }
+@keyframes patronis-io-stripes { from { background-position: 0 0, 0 0; } to { background-position: 24px 0, 0 0; } }
+#patronis-io-bg-pause, #patronis-io-bg-resume, #patronis-io-bg-cancel { display: none; }
+
+.patronis-io-done { margin-top: 24px; }
+.patronis-io-done-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.patronis-io-done-head h3 { margin: 0; }
+.patronis-io-done-table td { vertical-align: middle; }
+.patronis-io-done-table .col-thumb { width: 52px; }
+.patronis-io-done-table .col-thumb img { width: 44px; height: 44px; object-fit: cover; border-radius: 4px; display: block; background: #f0f0f1; }
+.patronis-io-done-table .col-act { width: 150px; text-align: right; }
+.patronis-io-fmt { display: inline-block; padding: 0 6px; border-radius: 3px; background: #f0f0f1; font-size: 11px; font-weight: 600; }
+.patronis-io-fmt.to { background: #e7f2fa; color: #135e96; }
+.patronis-io-undone { opacity: .45; }
+#patronis-io-done-pages .button { min-width: 30px; }
+.patronis-io-recent { margin-top: 20px; }
+.patronis-io-recent summary { cursor: pointer; font-weight: 600; margin-bottom: 8px; }
+.patronis-io-recent .patronis-io-log { display: table; }
+.patronis-io-state { min-height: 20px; font-weight: 500; }
+.patronis-io-state.ok { color: #008a20; }
+.patronis-io-state.err { color: #b32d2e; }
+.patronis-io-actions .button { margin-right: 8px; }
+.patronis-io-actions-small .button { margin-right: 6px; }
+
+.patronis-io-log { margin-top: 16px; display: none; }
+.patronis-io-log td, .patronis-io-log th { vertical-align: middle; }
+
+.patronis-io-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; line-height: 18px; }
+.patronis-io-badge.ok { background: #edfaef; color: #008a20; }
+.patronis-io-badge.err { background: #fcf0f1; color: #b32d2e; }
+.patronis-io-badge.skip { background: #f0f0f1; color: #50575e; }
+.patronis-io-badge.warn { background: #fcf9e8; color: #996800; }
+
+.patronis-io-filter { float: none; margin: 14px 0 8px; }
+.patronis-io-diag td { vertical-align: top; }
+.patronis-io-diag .col-time { width: 110px; white-space: nowrap; }
+.patronis-io-diag .col-level { width: 80px; }
+.patronis-io-diag .col-event { width: 170px; }
+.patronis-io-diag .col-obj { width: 60px; }
+.patronis-io-diag details { margin-top: 4px; }
+.patronis-io-diag summary { cursor: pointer; color: #2271b1; font-size: 12px; }
+.patronis-io-diag pre { max-height: 360px; overflow: auto; background: #f6f7f7; border: 1px solid #dcdcde; padding: 10px; font-size: 11px; line-height: 1.5; white-space: pre-wrap; word-break: break-all; }
+.patronis-io-danger { color: #b32d2e !important; border-color: #b32d2e !important; }
+.patronis-io-actions .patronis-io-state { display: inline-block; margin-left: 8px; }
+.patronis-io-meta { color: #50575e; font-size: 12px; }
+.patronis-io-status .button-small, .patronis-io-status .button-link { margin-top: 4px; }
+
+.patronis-io-form h2 { margin-top: 28px; padding-bottom: 6px; border-bottom: 1px solid #f0f0f1; }
+.patronis-io-form h2:first-of-type { margin-top: 0; }
+.patronis-io-inline { margin-right: 16px; }
+.patronis-io-mt { display: inline-block; margin-top: 8px; }
+.patronis-io-q label { margin-right: 16px; }
+.patronis-io-q input { width: 70px; }
+
+.patronis-io-yes { color: #008a20; font-weight: 600; }
+.patronis-io-no { color: #b32d2e; }
+.patronis-io-server th { width: 260px; }
+.patronis-io-list { list-style: disc; padding-left: 20px; }
+
+.column-patronis_io { width: 170px; }
+
+@media (max-width: 900px) { .patronis-io-cards { grid-template-columns: repeat(2, 1fr); } }
+
+.patronis-io-sub-options { margin: 6px 0 10px 24px; padding-left: 10px; border-left: 2px solid #dcdcde; }
+.patronis-io-inline-form { display: inline; }
+
+.patronis-io-free { display: inline-block; background: #00a32a; color: #fff; font-size: 11px; font-weight: 600; padding: 1px 8px; border-radius: 10px; line-height: 18px; }
+.patronis-io-cards-4 { grid-template-columns: repeat(4, 1fr); }
+.patronis-io-num-sm { font-size: 16px; }
+.patronis-io-dash-hero { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 18px 20px 6px; }
+.patronis-io-dash-h { margin: 28px 0 10px; font-size: 17px; display: flex; align-items: baseline; gap: 10px; }
+.patronis-io-dash-h .patronis-io-meta { font-weight: 400; }
+.patronis-io-news { display: grid; gap: 12px; }
+.patronis-io-news-item { position: relative; background: #fff; border: 1px solid #dcdcde; border-left: 4px solid #2271b1; border-radius: 6px; padding: 14px 44px 14px 18px; }
+.patronis-io-news-item.type-new { border-left-color: #00a32a; }
+.patronis-io-news-item.type-offer { border-left-color: #d63638; }
+.patronis-io-news-item.type-warning { border-left-color: #dba617; }
+.patronis-io-news-item h3 { margin: 2px 0 6px; font-size: 15px; }
+.patronis-io-news-item p { margin: 0 0 10px; color: #3c434a; }
+.patronis-io-news-date { font-size: 11px; color: #787c82; }
+.patronis-io-dismiss { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 20px; line-height: 1; color: #787c82; cursor: pointer; }
+.patronis-io-dismiss:hover { color: #1d2327; }
+.patronis-io-plugins { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+.patronis-io-plugin { display: flex; flex-direction: column; background: #fff; border: 1px solid #dcdcde; border-radius: 10px; overflow: hidden; transition: box-shadow .15s, border-color .15s; }
+.patronis-io-plugin:hover { border-color: #2271b1; box-shadow: 0 4px 14px rgba(0,0,0,.07); }
+.patronis-io-plugin-img { display: block; aspect-ratio: 16 / 9; background: #f0f0f1; overflow: hidden; }
+.patronis-io-plugin-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.patronis-io-plugin-body { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 18px; }
+.patronis-io-plugin-cat { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #2271b1; margin-bottom: 4px; }
+.patronis-io-plugin-body h3 { margin: 0 0 6px; font-size: 17px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.patronis-io-plugin-tag { margin: 0 0 8px; font-weight: 600; color: #1d2327; }
+.patronis-io-plugin-desc { margin: 0 0 10px; color: #50575e; line-height: 1.5; }
+.patronis-io-plugin-features { margin: 0 0 12px; padding: 0; list-style: none; }
+.patronis-io-plugin-features li { position: relative; padding-left: 22px; margin: 0 0 5px; line-height: 1.45; color: #3c434a; }
+.patronis-io-plugin-features li::before { content: "✓"; position: absolute; left: 2px; top: 0; color: #00a32a; font-weight: 700; }
+.patronis-io-plugin-price { margin: auto 0 12px; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #135e96; }
+.patronis-io-plugin-buttons { margin: 0; display: flex; gap: 8px; flex-wrap: wrap; }
+.patronis-io-feed-refresh { font-size: 12px; font-weight: 400; }
+.patronis-io-dash-foot { margin-top: 24px; color: #787c82; font-size: 12px; }
+@media (max-width: 900px) { .patronis-io-cards-4 { grid-template-columns: repeat(2, 1fr); } }
+.patronis-io-news-body { color: #3c434a; margin-bottom: 10px; }
+.patronis-io-news-body p { margin: 0 0 8px; }
+.patronis-io-news-body ul, .patronis-io-news-body ol { margin: 0 0 8px 20px; }
+.patronis-io-news-actions { margin: 0; display: flex; gap: 8px; flex-wrap: wrap; }
+.patronis-io-news-item .patronis-io-badge { margin-bottom: 4px; }
+
+/* Info icons & tooltips (same look as the other WPat plugins) */
+.patronis-io-wrap .patronis-io-info-icon { display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; flex-shrink: 0; width: 18px; height: 18px; min-height: 18px; padding: 0; margin: 0 0 0 6px; border: 0; border-radius: 50%; background: #052366; color: #fff; font: 700 12px/1 Arial, sans-serif; cursor: help; box-shadow: none; }
+.patronis-io-wrap .patronis-io-info-icon:hover { background: #003bf4; }
+.patronis-io-wrap .patronis-io-info-icon:focus-visible { outline: 2px solid #003bf4; outline-offset: 3px; }
+#patronis-io-tooltip { position: fixed; z-index: 100100; box-sizing: border-box; width: max-content; max-width: min(340px, calc(100vw - 16px)); max-height: calc(100vh - 16px); overflow: auto; padding: 12px 14px; border-radius: 8px; background: #052366; color: #fff; font: 400 13px/1.6 system-ui, sans-serif; box-shadow: 0 6px 24px rgba(0,0,0,.2); white-space: normal; overflow-wrap: anywhere; text-align: left; }
+#patronis-io-tooltip[hidden] { display: none; }
+.patronis-io-card .patronis-io-info-icon { width: 16px; height: 16px; min-height: 16px; font-size: 11px; margin-left: 4px; }
+.patronis-io-actions .patronis-io-info-icon { margin: 0 12px 0 -2px; }
+.patronis-io-feed-source { margin: 14px 0 0; }
+/* 1.8.0: opt-in for the patronis.gr list */
+.patronis-io-optin { margin-top: 24px; background: #fff; border: 1px solid #dcdcde; border-left: 4px solid #052366; border-radius: 6px; padding: 16px 20px 6px; }
+.patronis-io-optin h2 { margin: 0 0 6px; font-size: 16px; }
+.patronis-io-optin p { margin: 0 0 10px; }
+/* Completed conversions: page being loaded */
+.patronis-io-done-table.is-loading tbody { opacity: .45; transition: opacity .15s; }
+.patronis-io-sub-option { margin: 6px 0 8px 24px; }
+/* 1.8.3: selection and bulk Undo */
+.patronis-io-done-bulk { display: flex; align-items: center; gap: 12px; margin: 8px 0; }
+.patronis-io-done-table .check-column { width: 2.2em; padding: 8px 0 0 10px; vertical-align: middle; }
+.patronis-io-done-table thead .check-column { padding-top: 8px; }
+.patronis-io-bg.is-restore .patronis-io-bar { background: #b26200; }
+.patronis-io-done-bulk { flex-wrap: wrap; }
+.patronis-io-done-bulk select { max-width: 340px; }
+.patronis-io-sel-run { font-weight: 600; }
+.patronis-io-done-table tr:has(.patronis-io-restore-failed) { box-shadow: inset 3px 0 0 #d63638; }
+.patronis-io-err-text { color: #b32d2e; }
+/* Pending per type */
+.patronis-io-types { display: block; margin-top: 4px; font-size: 12px; color: #50575e; }
+.patronis-io-type.is-off { color: #a7aaad; text-decoration: line-through; }
+.patronis-io-type-note { display: block; color: #8c5a00; }
+/* 1.8.7: compression levels */
+.patronis-io-level { display: flex; gap: 10px; align-items: flex-start; border: 1px solid #dcdcde; border-radius: 6px; padding: 10px 14px; margin: 0 0 8px; max-width: 760px; background: #fff; cursor: pointer; }
+.patronis-io-level:has(input:checked) { border-color: #052366; box-shadow: 0 0 0 1px #052366; }
+.patronis-io-level input[type=radio] { margin-top: 3px; }
+.patronis-io-level-body { display: flex; flex-direction: column; gap: 3px; }
+.patronis-io-level-save { color: #00752e; font-weight: 600; font-size: 12px; }
+.patronis-io-level-text { color: #50575e; }
+.patronis-io-q-custom { display: flex; gap: 14px; margin-top: 6px; flex-wrap: wrap; }
+.patronis-io-q-custom input { width: 70px; }
+.patronis-io-level-body strong + .patronis-io-info-icon { margin-left: 6px; }
+.patronis-io-level-body > strong, .patronis-io-level-body > label { display: inline; }
+/* Info icons: always right next to their field or button */
+.patronis-io-wrap .patronis-io-with-tip { display: inline-flex; align-items: center; gap: 0; max-width: 100%; }
+.patronis-io-wrap .patronis-io-with-tip > input, .patronis-io-wrap .patronis-io-with-tip > select { margin-right: 0; }
+.patronis-io-actions-small .patronis-io-info-icon, .patronis-io-done-bulk .patronis-io-info-icon { margin: 0 14px 0 6px; }
+.patronis-io-done-bulk { gap: 0; }
+.patronis-io-done-bulk > * { margin-right: 6px; }
+.patronis-io-sel-run .patronis-io-info-icon { margin-left: 6px; }
+.patronis-io-type-note:empty { display: none; }
+/* 1.9.0: admin language dropdown with flags */
+.patronis-io-lang { position: relative; display: inline-block; }
+.patronis-io-lang-btn { display: inline-flex; align-items: center; gap: 8px; min-width: 260px; min-height: 34px; padding: 4px 10px; border: 1px solid #8c8f94; border-radius: 4px; background: #fff; color: #1d2327; font-size: 14px; cursor: pointer; text-align: left; }
+.patronis-io-lang-btn:focus { outline: 2px solid #2271b1; outline-offset: 1px; }
+.patronis-io-lang-caret { margin-left: auto; color: #50575e; }
+.patronis-io-lang img { width: 20px; height: 15px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex-shrink: 0; }
+.patronis-io-lang-list { position: absolute; z-index: 1000; top: calc(100% + 4px); left: 0; min-width: 100%; margin: 0; padding: 4px 0; list-style: none; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+.patronis-io-lang-list li { display: flex; align-items: center; gap: 8px; margin: 0; padding: 7px 12px; cursor: pointer; white-space: nowrap; }
+.patronis-io-lang-list li:hover, .patronis-io-lang-list li:focus { background: #f0f6fc; outline: none; }
+.patronis-io-lang-list li[aria-selected="true"] { font-weight: 600; background: #e8ecf6; }
+.patronis-io-lang:not(.is-enhanced) select { min-width: 260px; }
+.patronis-io-sub-option.is-disabled label { color: #a7aaad; cursor: not-allowed; }
+.patronis-io-bar.no-anim { transition: none !important; }
+/* 1.9.7: bundled WPat plugins banner (Dashboard) */
+.patronis-io-promo { position: relative; margin: 24px 0 8px; border: 1px solid #dcdcde; border-radius: 8px; background: linear-gradient(180deg, #f6f7f7 0%, #eceef0 100%); box-shadow: 0 1px 2px rgba(0,0,0,.04); transition: border-color .2s ease, box-shadow .2s ease; }
+.patronis-io-promo:hover { border-color: #c3c4c7; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+.patronis-io-promo-link { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 28px; align-items: center; padding: 24px 56px 24px 28px; border-radius: 8px; text-decoration: none; color: #1d2327; }
+.patronis-io-promo-link:hover, .patronis-io-promo-link:focus { color: #1d2327; }
+.patronis-io-promo-link:focus { outline: 2px solid #2271b1; outline-offset: 2px; box-shadow: none; }
+.patronis-io-promo-text { display: flex; flex-direction: column; gap: 8px; }
+.patronis-io-promo-eyebrow { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #646970; font-weight: 600; }
+.patronis-io-promo-title { font-size: 19px; line-height: 1.35; font-weight: 600; color: #1d2327; }
+.patronis-io-promo-sub { font-size: 13px; line-height: 1.6; color: #50575e; max-width: 560px; }
+.patronis-io-promo-cta { align-self: flex-start; margin-top: 6px; padding: 7px 14px; border-radius: 4px; background: #3c434a; color: #fff; font-weight: 600; font-size: 13px; transition: background .2s ease; }
+.patronis-io-promo-link:hover .patronis-io-promo-cta, .patronis-io-promo-link:focus .patronis-io-promo-cta { background: #1d2327; }
+.patronis-io-promo-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.patronis-io-promo-tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: 0; padding: 12px 6px; border-radius: 6px; background: #fff; border: 1px solid #e0e0e2; color: #3c434a; font-size: 11.5px; line-height: 1.25; text-align: center; transition: border-color .2s ease; }
+.patronis-io-promo-link:hover .patronis-io-promo-tile { border-color: #c3c4c7; }
+.patronis-io-promo-tile svg { color: #646970; }
+.patronis-io-promo-close { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; padding: 0; border: 0; border-radius: 50%; background: transparent; color: #787c82; font-size: 22px; line-height: 1; cursor: pointer; transition: background .15s ease, color .15s ease; }
+.patronis-io-promo-close:hover { background: #dcdcde; color: #1d2327; }
+.patronis-io-promo-close:focus { outline: 2px solid #2271b1; outline-offset: 1px; }
+@media (max-width: 1100px) { .patronis-io-promo-link { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .patronis-io-promo-link { padding: 20px 44px 20px 18px; } .patronis-io-promo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .patronis-io-promo-title { font-size: 17px; } }

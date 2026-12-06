@@ -1,0 +1,1390 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Patronis Image Optimizer 1.8.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/patronis-image-optimizer\n"
+"POT-Creation-Date: 2026-12-03 21:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: patronis-image-optimizer\n"
+
+#. Plugin Name of the plugin
+#: patronis-image-optimizer.php
+msgid "Patronis Image Optimizer"
+msgstr ""
+
+#: class-patronis-io-admin.php:83 class-patronis-io-admin.php:84
+#: class-patronis-io-admin.php:130 class-patronis-io-admin.php:274
+#: class-patronis-io-admin.php:795
+msgid "Settings"
+msgstr ""
+
+#: class-patronis-io-admin.php:155
+msgid ""
+"WebP: much smaller files, supported by all modern browsers. The safest "
+"choice."
+msgstr ""
+
+#: class-patronis-io-admin.php:156
+msgid ""
+"AVIF: even smaller files than WebP, but slower to create and needs server "
+"support (see the Server tab)."
+msgstr ""
+
+#: class-patronis-io-admin.php:157
+msgid ""
+"Keeps JPEG/PNG and only reduces their file size. No change of format or "
+"addresses."
+msgstr ""
+
+#: class-patronis-io-admin.php:158
+msgid ""
+"If the server cannot create AVIF, images are converted to WebP instead of "
+"failing."
+msgstr ""
+
+#: class-patronis-io-admin.php:159
+msgid ""
+"The site uses the new files; the originals stay on disk, so any image can be"
+" undone. Uses more disk space."
+msgstr ""
+
+#: class-patronis-io-admin.php:160
+msgid ""
+"The originals are deleted after the conversion to save disk space. Undo is "
+"not possible – take a full backup first."
+msgstr ""
+
+#: class-patronis-io-admin.php:161
+msgid ""
+"Images matching these rules are never converted. Examples: 2023/ (a whole "
+"folder), *logo* (any file with “logo” in its name), email-*.png."
+msgstr ""
+
+#: class-patronis-io-admin.php:162
+msgid "Photos. Usually the biggest savings."
+msgstr ""
+
+#: class-patronis-io-admin.php:163
+msgid ""
+"Graphics, logos, screenshots. Transparency is kept. Animated PNGs are "
+"skipped."
+msgstr ""
+
+#: class-patronis-io-admin.php:164
+msgid ""
+"Existing WebP files are processed only when the output is AVIF or "
+"“Compression only”. Animated WebP are skipped."
+msgstr ""
+
+#: class-patronis-io-admin.php:165
+msgid ""
+"WebP quality 1–100. Higher = sharper but bigger. 80–85 keeps photos sharp "
+"with much smaller files."
+msgstr ""
+
+#: class-patronis-io-admin.php:166
+msgid ""
+"AVIF quality 1–100. 55–65 looks like JPEG 80–85. Use about 70 for images "
+"with text or sharp edges."
+msgstr ""
+
+#: class-patronis-io-admin.php:167
+msgid ""
+"Used only in “Compression only” mode for JPEG files. 80–85 recommended."
+msgstr ""
+
+#: class-patronis-io-admin.php:168
+msgid ""
+"Very large originals are resized to this width/height before the conversion,"
+" e.g. 2560. 0 = keep the original size."
+msgstr ""
+
+#: class-patronis-io-admin.php:169
+msgid "New images uploaded to the Media Library are converted automatically."
+msgstr ""
+
+#: class-patronis-io-admin.php:170
+msgid ""
+"The upload finishes immediately and the conversion runs right after it, in "
+"the background. Old addresses inserted meanwhile are fixed automatically."
+msgstr ""
+
+#: class-patronis-io-admin.php:171
+msgid ""
+"The conversion happens during the upload, so the upload takes a few seconds "
+"longer."
+msgstr ""
+
+#: class-patronis-io-admin.php:172
+msgid ""
+"Once an hour, images that were not converted (imports, FTP, uploads while "
+"the plugin was off) start converting in the background."
+msgstr ""
+
+#: class-patronis-io-admin.php:173
+msgid ""
+"If the converted file would be larger than the original, the image is left "
+"as it is."
+msgstr ""
+
+#: class-patronis-io-admin.php:174
+msgid ""
+"Updates image addresses in posts, pages, products and Elementor / Divi / "
+"tagDiv templates."
+msgstr ""
+
+#: class-patronis-io-admin.php:175
+msgid ""
+"Updates image addresses stored in post meta: Elementor data, custom fields, "
+"SEO plugins."
+msgstr ""
+
+#: class-patronis-io-admin.php:176
+msgid ""
+"Updates image addresses in theme settings, widgets, logo and Divi / tagDiv "
+"options."
+msgstr ""
+
+#: class-patronis-io-admin.php:177
+msgid "Updates category and tag images."
+msgstr ""
+
+#: class-patronis-io-admin.php:178
+msgid ""
+"After changes, clears Elementor / Divi / tagDiv CSS and page caches so "
+"visitors see the new images. In bulk runs this happens once, at the end."
+msgstr ""
+
+#: class-patronis-io-admin.php:179
+msgid ""
+"How many images are converted per request in the background. Lower it to 1–2"
+" if the server is slow or times out (AVIF is slow)."
+msgstr ""
+
+#: class-patronis-io-admin.php:180
+msgid ""
+"Converts all pending images on the server, one set at a time. You can close "
+"this page."
+msgstr ""
+
+#: class-patronis-io-admin.php:181
+msgid ""
+"Stops after the current set and clears the caches. Continue whenever you "
+"want."
+msgstr ""
+
+#: class-patronis-io-admin.php:182
+msgid "Continues from where it stopped."
+msgstr ""
+
+#: class-patronis-io-admin.php:183
+msgid "Ends the run. Images already converted stay converted."
+msgstr ""
+
+#: class-patronis-io-admin.php:184
+msgid "Puts images that failed back to the pending list."
+msgstr ""
+
+#: class-patronis-io-admin.php:185
+msgid ""
+"Puts skipped images back to the pending list, e.g. after changing exclusions"
+" or file types."
+msgstr ""
+
+#: class-patronis-io-admin.php:186
+msgid "Clears Elementor / Divi / tagDiv CSS and page caches now."
+msgstr ""
+
+#: class-patronis-io-admin.php:187
+msgid "Find a converted image by its title."
+msgstr ""
+
+#: class-patronis-io-admin.php:188
+msgid ""
+"Undo restores the original file and all database references. Available only "
+"for images converted with “Keep originals”."
+msgstr ""
+
+#: class-patronis-io-admin.php:189
+msgid "Images waiting to be converted."
+msgstr ""
+
+#: class-patronis-io-admin.php:190
+msgid "Images converted successfully."
+msgstr ""
+
+#: class-patronis-io-admin.php:191
+msgid ""
+"Images not converted on purpose (excluded, animated, would be larger…). The "
+"reason is shown in the Media Library."
+msgstr ""
+
+#: class-patronis-io-admin.php:192
+msgid "Images whose conversion failed. Details in Diagnostics."
+msgstr ""
+
+#: class-patronis-io-admin.php:193
+msgid "Total disk space saved by the conversions."
+msgstr ""
+
+#: class-patronis-io-admin.php:194
+msgid ""
+"Downloads all records of the last 24 hours with technical details of the "
+"site, for troubleshooting (e.g. with an AI model)."
+msgstr ""
+
+#: class-patronis-io-admin.php:195
+msgid "Copies the same data to the clipboard."
+msgstr ""
+
+#: class-patronis-io-admin.php:196
+msgid "Deletes all diagnostic records."
+msgstr ""
+
+#: class-patronis-io-admin.php:197
+msgid "Reads the latest announcements and plugins from patronis.gr now."
+msgstr ""
+
+#: class-patronis-io-admin.php:200
+msgid ""
+"Replace mode is active: the original files will be DELETED and cannot be "
+"restored. Make sure you have a full backup (files + database). Continue?"
+msgstr ""
+
+#: class-patronis-io-admin.php:201
+msgid ""
+"Undo the conversion? The original image will be restored and all database "
+"references reverted."
+msgstr ""
+
+#: class-patronis-io-admin.php:202
+msgid "Optimizing…"
+msgstr ""
+
+#: class-patronis-io-admin.php:204 class-patronis-io-admin.php:334
+msgid "Ready"
+msgstr ""
+
+#: class-patronis-io-admin.php:205 class-patronis-io-admin.php:794
+msgid "Running in the background"
+msgstr ""
+
+#: class-patronis-io-admin.php:206
+msgid "Paused"
+msgstr ""
+
+#: class-patronis-io-admin.php:207
+msgid "Completed"
+msgstr ""
+
+#: class-patronis-io-admin.php:208
+msgid "Stopped with error"
+msgstr ""
+
+#: class-patronis-io-admin.php:210
+msgid "Estimated time left"
+msgstr ""
+
+#: class-patronis-io-admin.php:211
+msgid "Last activity"
+msgstr ""
+
+#: class-patronis-io-admin.php:212
+msgid "s ago"
+msgstr ""
+
+#: class-patronis-io-admin.php:213
+msgid "This run"
+msgstr ""
+
+#: class-patronis-io-admin.php:214
+msgid ""
+"No activity for over 2 minutes. The REST request chain may be blocked "
+"(security plugin, firewall or password protection); while this page stays "
+"open it keeps converting."
+msgstr ""
+
+#: class-patronis-io-admin.php:215
+msgid ""
+"WP-Cron is disabled (DISABLE_WP_CRON): make sure a server cron job calls wp-"
+"cron.php every minute."
+msgstr ""
+
+#: class-patronis-io-admin.php:216
+msgid "h"
+msgstr ""
+
+#: class-patronis-io-admin.php:217
+msgid "min"
+msgstr ""
+
+#: class-patronis-io-admin.php:218
+msgid "Undo"
+msgstr ""
+
+#: class-patronis-io-admin.php:219 class-patronis-io-admin.php:550
+msgid "New uploads waiting"
+msgstr ""
+
+#: class-patronis-io-admin.php:220 class-patronis-io-admin.php:551
+msgid "Originals waiting for deletion"
+msgstr ""
+
+#: class-patronis-io-admin.php:221
+msgid "upload"
+msgstr ""
+
+#: class-patronis-io-admin.php:222
+msgid "Originals not kept"
+msgstr ""
+
+#: class-patronis-io-admin.php:223
+msgid "No completed conversions yet."
+msgstr ""
+
+#: class-patronis-io-admin.php:224
+msgid "Undone: the original image is back in use."
+msgstr ""
+
+#: class-patronis-io-admin.php:225
+msgid "Page"
+msgstr ""
+
+#: class-patronis-io-admin.php:226
+msgid "of"
+msgstr ""
+
+#: class-patronis-io-admin.php:227 class-patronis-io-admin.php:335
+msgid "images"
+msgstr ""
+
+#: class-patronis-io-admin.php:228
+msgid "Information"
+msgstr ""
+
+#: class-patronis-io-admin.php:229
+msgid ""
+"Cancel the background optimization? Already optimized images stay optimized."
+msgstr ""
+
+#: class-patronis-io-admin.php:230
+msgid "Working…"
+msgstr ""
+
+#: class-patronis-io-admin.php:231
+msgid "Done"
+msgstr ""
+
+#: class-patronis-io-admin.php:232
+msgid "saved"
+msgstr ""
+
+#: class-patronis-io-admin.php:233
+msgid "Caches cleared."
+msgstr ""
+
+#: class-patronis-io-admin.php:234
+msgid "JSON copied to the clipboard."
+msgstr ""
+
+#: class-patronis-io-admin.php:235
+msgid "Copy failed. Use the download button."
+msgstr ""
+
+#: class-patronis-io-admin.php:236
+msgid "Delete all diagnostic entries?"
+msgstr ""
+
+#: class-patronis-io-admin.php:238 class-patronis-io-admin.php:314
+#: class-patronis-io-admin.php:788
+msgid "Optimized"
+msgstr ""
+
+#: class-patronis-io-admin.php:239 class-patronis-io-admin.php:315
+#: class-patronis-io-admin.php:631
+msgid "Skipped"
+msgstr ""
+
+#: class-patronis-io-admin.php:240 class-patronis-io-admin.php:631
+msgid "Error"
+msgstr ""
+
+#: class-patronis-io-admin.php:241 class-patronis-io-admin.php:627
+msgid "Restored"
+msgstr ""
+
+#: class-patronis-io-admin.php:255
+msgid ""
+"A bulk run was interrupted before the caches were cleared. Click \"Clear "
+"builder & page caches\" so visitors see the new images."
+msgstr ""
+
+#: class-patronis-io-admin.php:258 class-patronis-io-background.php:253
+#: class-patronis-io-optimizer.php:176
+msgid ""
+"The server cannot create the selected format (missing Imagick/GD support)."
+msgstr ""
+
+#: class-patronis-io-admin.php:260
+msgid "AVIF is not supported by this server; WebP will be used instead."
+msgstr ""
+
+#: class-patronis-io-admin.php:275 class-patronis-io-admin.php:794
+msgid "Bulk optimization"
+msgstr ""
+
+#: class-patronis-io-admin.php:276
+msgid "Server & compatibility"
+msgstr ""
+
+#: class-patronis-io-admin.php:283
+msgid ""
+"Compress images and convert them to WebP / AVIF. Database paths are updated "
+"automatically (Elementor, Divi, tagDiv Composer compatible)."
+msgstr ""
+
+#: class-patronis-io-admin.php:309 class-patronis-io-admin.php:424
+#: class-patronis-io-admin.php:791
+msgid "Compression only (same format)"
+msgstr ""
+
+#: class-patronis-io-admin.php:310 class-patronis-io-admin.php:433
+msgid "Replace originals"
+msgstr ""
+
+#: class-patronis-io-admin.php:310 class-patronis-io-admin.php:432
+msgid "Keep originals"
+msgstr ""
+
+#: class-patronis-io-admin.php:313 class-patronis-io-admin.php:789
+msgid "Pending"
+msgstr ""
+
+#: class-patronis-io-admin.php:316 class-patronis-io-admin.php:957
+#: class-patronis-io-admin.php:972
+msgid "Errors"
+msgstr ""
+
+#: class-patronis-io-admin.php:317 class-patronis-io-admin.php:790
+msgid "Space saved"
+msgstr ""
+
+#: class-patronis-io-admin.php:321 class-patronis-io-admin.php:420
+#: class-patronis-io-admin.php:791
+msgid "Output format"
+msgstr ""
+
+#: class-patronis-io-admin.php:322
+msgid "Originals"
+msgstr ""
+
+#: class-patronis-io-admin.php:323
+msgid "Change"
+msgstr ""
+
+#: class-patronis-io-admin.php:327
+msgid ""
+"Replace mode: originals are deleted after conversion and cannot be restored."
+" Take a full backup first."
+msgstr ""
+
+#: class-patronis-io-admin.php:329
+msgid "Tip: take a database backup before the first bulk run."
+msgstr ""
+
+#: class-patronis-io-admin.php:346
+msgid "Start background optimization"
+msgstr ""
+
+#: class-patronis-io-admin.php:347
+msgid "Pause"
+msgstr ""
+
+#: class-patronis-io-admin.php:348
+msgid "Resume"
+msgstr ""
+
+#: class-patronis-io-admin.php:349
+msgid "Cancel"
+msgstr ""
+
+#: class-patronis-io-admin.php:351
+msgid ""
+"The conversion runs on the server one set per request; you can close this "
+"tab and come back later. Caches are cleared once at the end."
+msgstr ""
+
+#: class-patronis-io-admin.php:354
+msgid "Retry errors"
+msgstr ""
+
+#: class-patronis-io-admin.php:355
+msgid "Retry skipped"
+msgstr ""
+
+#: class-patronis-io-admin.php:356
+msgid "Clear builder & page caches"
+msgstr ""
+
+#: class-patronis-io-admin.php:361
+msgid "Completed conversions"
+msgstr ""
+
+#: class-patronis-io-admin.php:362
+msgid "Search by title…"
+msgstr ""
+
+#: class-patronis-io-admin.php:364
+msgid ""
+"Undo restores the original file and reverts all database references. It is "
+"available only for images converted with \"Keep originals\"."
+msgstr ""
+
+#: class-patronis-io-admin.php:368 class-patronis-io-admin.php:382
+msgid "Image"
+msgstr ""
+
+#: class-patronis-io-admin.php:369 class-patronis-io-admin.php:417
+msgid "Conversion"
+msgstr ""
+
+#: class-patronis-io-admin.php:370
+msgid "Size"
+msgstr ""
+
+#: class-patronis-io-admin.php:371
+msgid "Date"
+msgstr ""
+
+#: class-patronis-io-admin.php:374
+msgid "Loading…"
+msgstr ""
+
+#: class-patronis-io-admin.php:380
+msgid "Latest activity (all statuses)"
+msgstr ""
+
+#: class-patronis-io-admin.php:382
+msgid "Status"
+msgstr ""
+
+#: class-patronis-io-admin.php:382
+msgid "Result"
+msgstr ""
+
+#: class-patronis-io-admin.php:398
+msgid "General"
+msgstr ""
+
+#: class-patronis-io-admin.php:401
+msgid "Admin language"
+msgstr ""
+
+#: class-patronis-io-admin.php:411
+msgid "Show news and plugins from Patronis Web Services"
+msgstr ""
+
+#: class-patronis-io-admin.php:422 class-patronis-io-admin.php:423
+msgid "not supported"
+msgstr ""
+
+#: class-patronis-io-admin.php:425
+msgid ""
+"WebP is supported by all modern browsers. AVIF gives smaller files but is "
+"slower to encode."
+msgstr ""
+
+#: class-patronis-io-admin.php:426
+msgid "Use WebP if the server does not support AVIF"
+msgstr ""
+
+#: class-patronis-io-admin.php:430
+msgid "Original files"
+msgstr ""
+
+#: class-patronis-io-admin.php:432
+msgid ""
+"the site uses the new files, the originals stay on disk and can be restored "
+"at any time."
+msgstr ""
+
+#: class-patronis-io-admin.php:433
+msgid "the originals are deleted to save disk space (no restore)."
+msgstr ""
+
+#: class-patronis-io-admin.php:434
+msgid ""
+"In both modes all references in the database (content, builders, theme "
+"options, widgets) are updated to the new files."
+msgstr ""
+
+#: class-patronis-io-admin.php:438
+msgid "Excluded folders / files"
+msgstr ""
+
+#: class-patronis-io-admin.php:441
+msgid ""
+"One rule per line, relative to the uploads folder. \"folder/\" = everything "
+"in that folder, * and ? = wildcards on the path or file name, plain text = "
+"any path that contains it. Excluded images are never converted (after "
+"changing the rules use \"Retry skipped\")."
+msgstr ""
+
+#: class-patronis-io-admin.php:445
+msgid "File types to process"
+msgstr ""
+
+#: class-patronis-io-admin.php:451
+msgid "WebP (only for AVIF or compression) – animated WebP are skipped"
+msgstr ""
+
+#: class-patronis-io-admin.php:457
+msgid ""
+"GIF files, animated WebP and animated PNG (APNG) are never converted, "
+"because the animation would be lost: they are detected automatically and "
+"marked as skipped."
+msgstr ""
+
+#: class-patronis-io-admin.php:462
+msgid "Compression"
+msgstr ""
+
+#: class-patronis-io-admin.php:474
+msgid "Maximum dimension (px)"
+msgstr ""
+
+#: class-patronis-io-admin.php:477
+msgid "Larger originals are resized to this width/height. 0 = no resizing."
+msgstr ""
+
+#: class-patronis-io-admin.php:481
+msgid "Options"
+msgstr ""
+
+#: class-patronis-io-admin.php:483
+msgid "Optimize new uploads automatically"
+msgstr ""
+
+#: class-patronis-io-admin.php:485
+msgid "In the background, right after the upload (faster uploads)"
+msgstr ""
+
+#: class-patronis-io-admin.php:486
+msgid "During the upload"
+msgstr ""
+
+#: class-patronis-io-admin.php:487
+msgid ""
+"In the background, an image inserted into a page before its conversion "
+"finishes is fixed automatically: the database is updated after the "
+"conversion and every save of a page rewrites old image URLs. In \"Replace "
+"originals\" mode the originals of new uploads are deleted 24 hours later, "
+"after a final database check."
+msgstr ""
+
+#: class-patronis-io-admin.php:489
+msgid ""
+"Automatic hourly conversion of images left behind (imports, FTP, uploads "
+"made while the plugin was off)"
+msgstr ""
+
+#: class-patronis-io-admin.php:490
+msgid "Skip an image if the result is larger than the original"
+msgstr ""
+
+#: class-patronis-io-admin.php:495
+msgid "Database & compatibility"
+msgstr ""
+
+#: class-patronis-io-admin.php:498
+msgid "Update paths in"
+msgstr ""
+
+#: class-patronis-io-admin.php:500
+msgid "Content (posts, pages, products, builder templates)"
+msgstr ""
+
+#: class-patronis-io-admin.php:501
+msgid "Post meta (Elementor data, custom fields, SEO)"
+msgstr ""
+
+#: class-patronis-io-admin.php:502
+msgid "Options (theme settings, widgets, Divi & tagDiv options)"
+msgstr ""
+
+#: class-patronis-io-admin.php:503
+msgid "Term meta (category images)"
+msgstr ""
+
+#: class-patronis-io-admin.php:507
+msgid "Caches"
+msgstr ""
+
+#: class-patronis-io-admin.php:509
+msgid "Clear Elementor / Divi / tagDiv CSS and page caches after changes"
+msgstr ""
+
+#: class-patronis-io-admin.php:510
+msgid ""
+"During bulk optimization the caches are cleared once, when the run finishes,"
+" is paused or cancelled."
+msgstr ""
+
+#: class-patronis-io-admin.php:514
+msgid "Images per set"
+msgstr ""
+
+#: class-patronis-io-admin.php:517
+msgid "Lower it if the server times out (AVIF is slow)."
+msgstr ""
+
+#: class-patronis-io-admin.php:522
+msgid "Save settings"
+msgstr ""
+
+#: class-patronis-io-admin.php:531
+msgid "Yes"
+msgstr ""
+
+#: class-patronis-io-admin.php:532
+msgid "No"
+msgstr ""
+
+#: class-patronis-io-admin.php:537
+msgid "Image library"
+msgstr ""
+
+#: class-patronis-io-admin.php:540
+msgid "WebP support"
+msgstr ""
+
+#: class-patronis-io-admin.php:541
+msgid "AVIF support"
+msgstr ""
+
+#: class-patronis-io-admin.php:541
+msgid "(requires WordPress 6.5+ and Imagick/GD with AVIF)"
+msgstr ""
+
+#: class-patronis-io-admin.php:542
+msgid "Memory limit"
+msgstr ""
+
+#: class-patronis-io-admin.php:543
+msgid "Uploads folder writable"
+msgstr ""
+
+#: class-patronis-io-admin.php:544 class-patronis-io-admin.php:545
+#: class-patronis-io-admin.php:546
+msgid "detected"
+msgstr ""
+
+#: class-patronis-io-admin.php:547
+msgid "Background endpoint (REST)"
+msgstr ""
+
+#: class-patronis-io-admin.php:548
+msgid "Next hourly cron run"
+msgstr ""
+
+#: class-patronis-io-admin.php:549
+msgid "disabled (a server cron job is needed)"
+msgstr ""
+
+#: class-patronis-io-admin.php:562
+msgid "How builder compatibility works"
+msgstr ""
+
+#: class-patronis-io-admin.php:564
+msgid ""
+"updates the JSON in _elementor_data (escaped URLs), page & kit settings, and"
+" regenerates the Elementor CSS files."
+msgstr ""
+
+#: class-patronis-io-admin.php:565
+msgid ""
+"updates shortcodes (Divi 4), block JSON (Divi 5), Theme Builder layouts, "
+"Divi theme options and clears the et-cache."
+msgstr ""
+
+#: class-patronis-io-admin.php:566
+msgid ""
+"updates shortcodes, base64-encoded attributes (tdc_css backgrounds), Cloud "
+"Library templates and theme options."
+msgstr ""
+
+#: class-patronis-io-admin.php:610 class-patronis-io-optimizer.php:1127
+msgid "compressed"
+msgstr ""
+
+#: class-patronis-io-admin.php:615
+msgid "Original will be deleted after the 24h check"
+msgstr ""
+
+#: class-patronis-io-admin.php:618
+msgid "Restore original"
+msgstr ""
+
+#: class-patronis-io-admin.php:624
+msgid "Queued"
+msgstr ""
+
+#: class-patronis-io-admin.php:624
+msgid "Converting…"
+msgstr ""
+
+#: class-patronis-io-admin.php:624
+msgid "background conversion"
+msgstr ""
+
+#: class-patronis-io-admin.php:627
+msgid "original in use"
+msgstr ""
+
+#: class-patronis-io-admin.php:634
+msgid "Not optimized"
+msgstr ""
+
+#: class-patronis-io-admin.php:639
+msgid "Optimize now"
+msgstr ""
+
+#: class-patronis-io-admin.php:662 class-patronis-io-admin.php:712
+#: class-patronis-io-admin.php:1053 class-patronis-io-admin.php:1068
+#: class-patronis-io-admin.php:1071
+msgid "Permission denied."
+msgstr ""
+
+#: class-patronis-io-admin.php:784
+msgid "Free image optimization by Patronis Web Services."
+msgstr ""
+
+#: class-patronis-io-admin.php:802
+msgid "News and more WPat plugins"
+msgstr ""
+
+#: class-patronis-io-admin.php:803
+msgid ""
+"Would you like to see announcements from Patronis Web Services and our other"
+" WordPress plugins here?"
+msgstr ""
+
+#: class-patronis-io-admin.php:806
+msgid "Yes, show them"
+msgstr ""
+
+#: class-patronis-io-admin.php:812
+msgid "Announcements"
+msgstr ""
+
+#: class-patronis-io-admin.php:816
+msgid "Dismiss"
+msgstr ""
+
+#: class-patronis-io-admin.php:818
+msgid "Important"
+msgstr ""
+
+#: class-patronis-io-admin.php:827
+msgid "Read more"
+msgstr ""
+
+#: class-patronis-io-admin.php:843
+msgid "More WPat plugins"
+msgstr ""
+
+#: class-patronis-io-admin.php:846
+msgid "Refresh"
+msgstr ""
+
+#: class-patronis-io-admin.php:869
+msgid "Installed"
+msgstr ""
+
+#: class-patronis-io-admin.php:889
+msgid "View plugin"
+msgstr ""
+
+#: class-patronis-io-admin.php:891
+msgid "Free version available"
+msgstr ""
+
+#: class-patronis-io-admin.php:904
+#, php-format
+msgid "Updated from patronis.gr: %s"
+msgstr ""
+
+#: class-patronis-io-admin.php:906
+msgid "Read directly from WPat Plugin Licences on this site."
+msgstr ""
+
+#: class-patronis-io-admin.php:908
+msgid ""
+"Showing the copy included in the plugin: patronis.gr has not been read yet."
+msgstr ""
+
+#: class-patronis-io-admin.php:910
+msgid "Last error"
+msgstr ""
+
+#: class-patronis-io-admin.php:956
+msgid "All"
+msgstr ""
+
+#: class-patronis-io-admin.php:958 class-patronis-io-admin.php:973
+msgid "Warnings"
+msgstr ""
+
+#: class-patronis-io-admin.php:963
+msgid ""
+"Diagnostics: every action of the plugin from the last 24 hours. Export the "
+"JSON and give it to an AI model to find the cause of a problem."
+msgstr ""
+
+#: class-patronis-io-admin.php:966
+msgid "Diagnostic entries deleted."
+msgstr ""
+
+#: class-patronis-io-admin.php:971
+msgid "Entries (24h)"
+msgstr ""
+
+#: class-patronis-io-admin.php:977
+msgid "Download JSON"
+msgstr ""
+
+#: class-patronis-io-admin.php:978
+msgid "Copy JSON"
+msgstr ""
+
+#: class-patronis-io-admin.php:982
+msgid "Clear entries"
+msgstr ""
+
+#: class-patronis-io-admin.php:986
+msgid ""
+"The JSON contains the environment (PHP, WordPress, GD/Imagick, active "
+"plugins, theme), the plugin settings, statistics and all entries. Only the "
+"last 24 hours are kept."
+msgstr ""
+
+#: class-patronis-io-admin.php:986
+msgid ""
+"It contains technical details of the site: share it only with people or "
+"tools you trust, never publicly."
+msgstr ""
+
+#: class-patronis-io-admin.php:999
+msgid "Time"
+msgstr ""
+
+#: class-patronis-io-admin.php:1000
+msgid "Level"
+msgstr ""
+
+#: class-patronis-io-admin.php:1001
+msgid "Event"
+msgstr ""
+
+#: class-patronis-io-admin.php:1003
+msgid "Message"
+msgstr ""
+
+#: class-patronis-io-admin.php:1007
+msgid "No entries in the last 24 hours."
+msgstr ""
+
+#: class-patronis-io-admin.php:1027
+msgid "Details"
+msgstr ""
+
+#: class-patronis-io-admin.php:1035
+msgid "Showing the latest 300 entries. The JSON export contains all of them."
+msgstr ""
+
+#: class-patronis-io-background.php:257
+msgid "There are no pending images."
+msgstr ""
+
+#: class-patronis-io-background.php:612
+msgid ""
+"Conversion was interrupted (PHP crash, memory or timeout). See Diagnostics."
+msgstr ""
+
+#: class-patronis-io-feed.php:366
+msgid "Please wait a minute before refreshing again."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:60 class-patronis-io-optimizer.php:166
+#, php-format
+msgid "Excluded by the rule \"%s\"."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:66 class-patronis-io-optimizer.php:171
+msgid "Animated image – not converted (the animation would be lost)."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:152
+msgid "Attachment not found."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:155
+msgid "Already optimized."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:160
+msgid "File type excluded in settings."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:179
+msgid "Already in the target format."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:184 class-patronis-io-optimizer.php:549
+msgid "Already being processed."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:252
+msgid "Original file is missing on disk."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:256
+msgid "The file is outside the uploads folder and is not processed."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:263
+#, php-format
+msgid "Image too large to process safely (%s megapixels)."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:324 class-patronis-io-optimizer.php:424
+msgid "Unsafe file path refused."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:364
+msgid "The optimized file would be larger than the original."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:383
+msgid "Nothing to optimize."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:417
+msgid "Could not create the backup folder."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:428
+msgid "Could not back up the original file."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:545
+msgid "This image cannot be restored (originals were not kept)."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:577 class-patronis-io-optimizer.php:586
+msgid "The original files are missing; restore is not possible."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:632
+msgid "Original restored."
+msgstr ""
+
+#: class-patronis-io-optimizer.php:696
+msgid "The image could not be saved."
+msgstr ""
+
+msgid ""
+"Keep only the main original (the other sizes are recreated from it on "
+"restore)"
+msgstr ""
+
+msgid ""
+"Saves disk space: of each image only the uploaded file is kept, not its "
+"thumbnails and other sizes (usually 30–60% of the space). On restore "
+"WordPress recreates all sizes from it, with the same names, as after an "
+"upload. Applies to images optimized from now on."
+msgstr ""
+
+msgid "The image sizes could not be recreated from the original."
+msgstr ""
+
+msgid "Cancel the background restore? Images already restored stay restored."
+msgstr ""
+
+#, php-format
+msgid ""
+"Undo the conversion of %d images? The originals will be restored in the "
+"background and all database references reverted."
+msgstr ""
+
+msgid "Undo selected"
+msgstr ""
+
+msgid "Clear selection"
+msgstr ""
+
+msgid "selected"
+msgstr ""
+
+msgid "Restoring in the background"
+msgstr ""
+
+msgid "Restore completed"
+msgstr ""
+
+msgid "Restore"
+msgstr ""
+
+msgid ""
+"The restore runs in the background; you can follow it in the progress bar."
+msgstr ""
+
+msgid "Select all on this page"
+msgstr ""
+
+msgid ""
+"Tick the images to undo (the selection is kept while you change page). One "
+"image is restored at once; more images are restored in the background in "
+"sets, with a progress bar. Only images converted with \"Keep originals\" can"
+" be selected."
+msgstr ""
+
+msgid ""
+"Another background run is in progress. Wait for it to finish or cancel it "
+"first."
+msgstr ""
+
+msgid "None of the selected images can be restored."
+msgstr ""
+
+msgid ""
+"Shows only the images of one conversion run: a bulk optimization (with its "
+"start time), or the new uploads / single conversions of a day."
+msgstr ""
+
+msgid ""
+"Selects every image of the chosen run, on all pages (e.g. all 5,000), "
+"without paging through them. \"Undo selected\" then restores them in the "
+"background in sets, with the progress bar; you can close the tab."
+msgstr ""
+
+msgid "All conversions"
+msgstr ""
+
+msgid "Conversion run"
+msgstr ""
+
+msgid "Select all of this conversion"
+msgstr ""
+
+msgid "Unknown conversion run."
+msgstr ""
+
+#, php-format
+msgid "Bulk optimization of %s"
+msgstr ""
+
+#, php-format
+msgid "New uploads of %s"
+msgstr ""
+
+#, php-format
+msgid "WP-CLI conversions of %s"
+msgstr ""
+
+#, php-format
+msgid "Conversions of %s"
+msgstr ""
+
+#, php-format
+msgid "Single conversions of %s"
+msgstr ""
+
+msgid "Failed restores"
+msgstr ""
+
+msgid "Restore failed"
+msgstr ""
+
+msgid "Select all of this list"
+msgstr ""
+
+msgid "Not selected in Settings → File types to process"
+msgstr ""
+
+#, php-format
+msgid "incl. %s restored"
+msgstr ""
+
+msgid ""
+"Images not optimized yet, per type. Restored images (Undo) count here again "
+"and are converted by the next bulk optimization; the automatic hourly run "
+"leaves them alone. Greyed types are not selected in Settings."
+msgstr ""
+
+msgid "Compression level"
+msgstr ""
+
+msgid "Light – highest quality"
+msgstr ""
+
+msgid "Balanced – recommended"
+msgstr ""
+
+msgid "Strong – smallest files"
+msgstr ""
+
+msgid ""
+"For product photos with fine detail, portfolios, images with text, logos or "
+"thin lines. The difference from the original cannot be seen even when "
+"zooming in."
+msgstr ""
+
+#, php-format
+msgid ""
+"For most sites, blogs and e-shops. At normal viewing size the images look "
+"the same as the originals; a trained eye may notice tiny differences only at"
+" 200% zoom."
+msgstr ""
+
+msgid ""
+"For large background / hero photos and galleries where speed matters most. "
+"Fine detail softens; text, sharp edges and smooth gradients (sky, shadows) "
+"may show visible artefacts or banding."
+msgstr ""
+
+#, php-format
+msgid "Files about 20–40% smaller"
+msgstr ""
+
+#, php-format
+msgid "Files about 40–70% smaller"
+msgstr ""
+
+#, php-format
+msgid "Files about 60–85% smaller"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Your own quality per format (1–100)."
+msgstr ""
+
+msgid ""
+"Savings depend on each image: photos shrink much more than graphics that are"
+" already small. Try a level on a few images first (\"Optimize now\" in the "
+"Media Library) and compare them on the page. A new level applies to images "
+"optimized from now on; to apply it to images already optimized, undo them "
+"and optimize again."
+msgstr ""
+
+msgid ""
+"WebP 90, AVIF 75, JPEG 90. Choose it when image quality matters more than "
+"size, or when images contain text and thin lines."
+msgstr ""
+
+msgid ""
+"WebP 82, AVIF 60, JPEG 82. The usual choice: big savings without a visible "
+"difference at normal size."
+msgstr ""
+
+msgid ""
+"WebP 70, AVIF 45, JPEG 70. Maximum speed. Check pages with text-in-image, "
+"logos and gradients after the conversion."
+msgstr ""
+
+msgid ""
+"Set the quality of each format yourself. Higher number = better quality and "
+"bigger file."
+msgstr ""
+
+#, php-format
+msgid "Custom (WebP %1$d, AVIF %2$d, JPEG %3$d)"
+msgstr ""
+
+#, php-format
+msgid "Automatic (WordPress language: %s)"
+msgstr ""
+
+msgid "From the makers of Patronis Image Optimizer"
+msgstr ""
+
+msgid "Faster, safer WordPress & WooCommerce sites with WPat plugins"
+msgstr ""
+
+msgid ""
+"Full-page caching, live product search, geo & IP protection, B2B wholesale, "
+"banners, site-wide find & replace and more. Most come with a free version."
+msgstr ""
+
+msgid "Explore WPat plugins"
+msgstr ""
+
+msgid "(opens in a new tab)"
+msgstr ""
+
+msgid "Hide this banner"
+msgstr ""
+
+msgid "Hide this banner. It stays hidden for your user account."
+msgstr ""
+
+msgid "Image Optimizer"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Diagnostics"
+msgstr ""
+
+msgid ""
+"Patronis Image Optimizer does not run while WPat Image Optimizer is active. "
+"Please keep only one of them; converted images are kept."
+msgstr ""
+
+msgid ""
+"Off by default. When on, the plugin's Dashboard shows Patronis announcements"
+" and the other WPat plugins. Only when you open that Dashboard and the saved"
+" copy is older than 12 hours, the site reads a public list from patronis.gr,"
+" and the browser loads the plugin images from patronis.gr. Nothing about "
+"your site is sent."
+msgstr ""
+
+msgid ""
+"When you open the plugin's Dashboard and the saved copy is older than 12 "
+"hours, the plugin reads a small public file from patronis.gr in the "
+"background. No information about your site is sent. When disabled, no "
+"request is made and the list included in the plugin is shown."
+msgstr ""
+
+msgid ""
+"If you turn this on, this site downloads a public list (announcements, "
+"plugin names, descriptions and images) from patronis.gr when you open this "
+"Dashboard, at most once every 12 hours. Nothing about your site or its "
+"visitors is sent. You can turn it off at any time in Settings."
+msgstr ""
+
+msgid ""
+"Language of the plugin screens, messages and Media Library labels. "
+"Translations come from translate.wordpress.org; a language appears here once"
+" its translation is installed on this site (Dashboard > Updates)."
+msgstr ""
+
+msgid ""
+"Compress images and convert them to WebP or AVIF in the background. Image "
+"URLs in your content, including Elementor, Divi and tagDiv Composer data, "
+"are updated automatically."
+msgstr ""
+
+msgid "Patronis"
+msgstr ""
+
+msgid ""
+"Language of all plugin screens and messages. It does not change the language"
+" of your site. \"Automatic\" follows your WordPress language when its "
+"translation is installed, otherwise English."
+msgstr ""
